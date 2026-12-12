@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- First in head: a meta CSP only governs what follows it. Same-origin stylesheet only; no inline
+         style or script, no external fonts. frame-ancestors and HSTS cannot be set by meta, and
+         GitHub Pages sets no custom headers. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Wineyard Privacy Policy</title>
+    <meta
+      name="description"
+      content="How the Wineyard app collects, uses, shares and protects your personal data."
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+      <header class="site">
+        <a class="brand" href="../">Wineyard</a>
+        <nav class="site" aria-label="Legal documents">
+          <ul>
+            <li><a href="./" aria-current="page">Privacy Policy</a></li>
+            <li><a href="../terms/">Terms of Use</a></li>
+            <li><a href="../delete-account/">Delete account</a></li>
+            <li><a href="../accessibility/">Accessibility</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main id="main">
+        <div class="draft-note" role="note">
+          <p>Draft for review — not legal advice</p>
+          <p>
+            This draft has not been reviewed by a lawyer. Remove this note only after legal review
+            and after every placeholder below has been filled in.
+          </p>
+        </div>
+
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          Effective date: <span class="placeholder">[OWNER TO FILL: effective date]</span><br />
+          Last updated: <span class="placeholder">[OWNER TO FILL: last updated date]</span>
+        </p>
+
+        <p>
+          This policy explains what personal data the Wineyard mobile app (“Wineyard”, “the app”)
+          collects, why we collect it, who we share it with, how long we keep it and what rights you
+          have. We wrote it to be read, not skimmed past: if something is unclear, contact us (see
+          <a href="#contact">section 14</a>).
+        </p>
+
+        <nav class="toc" aria-label="Contents">
+          <ol>
+            <li><a href="#who-we-are">Who we are</a></li>
+            <li><a href="#summary">The short version</a></li>
+            <li><a href="#data">What we collect and why</a></li>
+            <li><a href="#device">What stays on your device</a></li>
+            <li><a href="#public">What other users can see</a></li>
+            <li><a href="#legal-bases">Legal bases (EU/EEA and UK users)</a></li>
+            <li><a href="#israel">Israeli privacy law</a></li>
+            <li><a href="#processors">Service providers and international transfers</a></li>
+            <li><a href="#retention">How long we keep data</a></li>
+            <li><a href="#rights">Your rights</a></li>
+            <li><a href="#age">Age limit</a></li>
+            <li><a href="#security">Security</a></li>
+            <li><a href="#changes">Changes to this policy</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="who-we-are">1. Who we are</h2>
+        <p>
+          Wineyard is operated by
+          <span class="placeholder">[OWNER TO FILL: legal entity name]</span>, registered at
+          <span class="placeholder">[OWNER TO FILL: postal address]</span>, Israel (“we”, “us”). We
+          are the controller (in Israeli law terms, the database owner) of the personal data
+          described in this policy.
+        </p>
+        <p>
+          Contact: <span class="placeholder">[OWNER TO FILL: contact email]</span>.
+          <span class="placeholder"
+            >[OWNER TO FILL: name and contact of a Data Protection Officer, if one is appointed or
+            required, and of an EU representative under GDPR Article 27, if required]</span
+          >
+        </p>
+
+        <h2 id="summary">2. The short version</h2>
+        <ul>
+          <li>You sign up with an email address and a password. You get a username.</li>
+          <li>
+            Your tasting journal, cellar and wishlist are private to your account. Price reports
+            (“bottle sightings”) you choose to share are visible to other signed-in users with your
+            username.
+          </li>
+          <li>
+            Your event RSVPs are private; other users only see how many people are going. Events you
+            submit as a host become public once we approve them, without your username.
+          </li>
+          <li>
+            When you scan a label, the photo is sent through our server to Google’s Gemini API so
+            the label can be read, only after you allow it in the app. The scan itself does not
+            store the photo. Barcode scans do not use AI.
+          </li>
+          <li>
+            Location is used only while you use the app and only if you allow it. We do not track
+            you in the background.
+          </li>
+          <li>
+            We show no ads, we do not sell your data, and the app contains no third-party analytics
+            or advertising tracking tools.
+          </li>
+          <li>You can delete your account at any time in the app: Settings → Delete my account.</li>
+        </ul>
+
+        <h2 id="data">3. What we collect and why</h2>
+
+        <h3>3.1 Account</h3>
+        <p>
+          <strong>What:</strong> your email address, your password (stored only as a secure hash by
+          our authentication provider, never readable by us), an account identifier, and sign-in
+          records such as when your account was created and last used. <strong>Why:</strong> to
+          create your account, sign you in, send account emails such as the sign-up confirmation
+          link, and keep your account secure.
+        </p>
+
+        <h3>3.2 Profile</h3>
+        <p>
+          <strong>What:</strong> your username (we generate one at sign-up and you can change it in
+          Settings) and a taste profile that the app calculates from your own ratings (body, tannin,
+          acidity and sweetness preferences). <strong>Why:</strong> to identify you in community
+          features and to suggest wines that match your palate.
+        </p>
+
+        <h3>3.3 Tasting journal</h3>
+        <p>
+          <strong>What:</strong> the wines you log, with vintage, rating, structure scores, notes
+          and tags you add; the photo taken during the scan (see below); and, only if you choose to
+          add them: the venue where you tasted it and a location point. <strong>Why:</strong> to
+          keep your personal tasting journal and calculate your taste profile. Journal entries are
+          private: other users cannot see them.
+        </p>
+        <p>
+          When you open the journal entry form after a scan, the app makes a new copy of the label
+          photo on your device, resized and re-encoded, and uploads that copy in the background so
+          it can be attached to your entry when you save it. Label photos are kept in a private
+          storage area that only your account can access, and are shown to you only through
+          short-lived links. If the copy cannot be made, no photo is uploaded and your entry is
+          saved without one.
+          <span class="placeholder"
+            >[OWNER TO CONFIRM after a device check: the re-encoded copy is
+            intended to drop the photo’s embedded metadata (EXIF, which can include the location
+            where the photo was taken and your device details). Do not state this as fact until an
+            uploaded photo has been checked on iOS and Android.]</span
+          >
+        </p>
+        <p>
+          <span class="placeholder">[OWNER TO CONFIRM: wording for counsel review]</span>
+          A photo for a journal entry you close without saving is deleted, on a best-effort basis,
+          when you leave the scanner. If the app is closed unexpectedly before that, the deletion
+          cannot reach our servers, or we cannot tell whether your entry was saved, the photo is
+          kept in your private storage until you delete your account. Deleting a journal entry does
+          not currently delete its photo; all your photos are deleted when you delete your account
+          (section 9).
+        </p>
+
+        <h3>3.4 Cellar and wishlist</h3>
+        <p>
+          <strong>What:</strong> wines you own, want or have drunk, with vintage, quantity and
+          drinking window. <strong>Why:</strong> to provide the cellar and wishlist features. This
+          data is private to your account.
+        </p>
+
+        <h3>3.5 Bottle sightings (price reports)</h3>
+        <p>
+          <strong>What:</strong> when you report that a wine is on sale at a venue, we store the
+          wine, the venue, the price, the currency and the time. <strong>Why:</strong> to show the
+          community where wines are available and at what price. Sightings are
+          <strong>public to other signed-in users</strong> and are shown with your username (see
+          <a href="#public">section 5</a>).
+        </p>
+
+        <h3>3.6 Event RSVPs and hosted events</h3>
+        <p>
+          <strong>What:</strong> when you tap “I’m going” on an event, we store the event, your
+          account identifier and the time. When you submit an event with “+ Host Pop-Up”, we store
+          the details you enter (host name, title, description, venue or location point, start and
+          end time, optional ticket link), its review status and a private link to your account.
+          <strong>Why:</strong> to show you which events you plan to attend and the total number of
+          people going; to review submitted events before they are published; to show you the status
+          of your own submissions; and to enforce a daily submission limit.
+        </p>
+        <p>
+          RSVPs are <strong>private to your account</strong>: other users only ever see an
+          aggregated count, never who is going. Event details you submit are
+          <strong>public once approved</strong>: they are shown to all users in Events and on the
+          map. The link between a submitted event and your account is never shown to other users. Do
+          not enter personal information about other people in an event submission.
+        </p>
+
+        <h3>3.7 Label scans</h3>
+        <p>
+          <strong>What:</strong> the label photo you take or choose, a resized copy of which is sent
+          to our server; the text and wine details read from it; and a daily count of your scans.
+          <strong>Why:</strong> to identify the wine and match it to our catalog. Our server
+          forwards the image to Google’s Gemini API, which reads the label and returns structured
+          details (such as producer, wine name, vintage and region). The daily count enforces a
+          fair-use scan limit and protects the service from abuse. The scan does not store the
+          image: our server passes it to Google’s Gemini API and keeps no copy once the scan is
+          done. Separately, if you then open the journal entry form, a re-encoded copy of the same
+          photo is uploaded to your private storage (section 3.3).
+        </p>
+        <p>
+          <span class="placeholder"
+            >[OWNER TO CONFIRM: draft free-tier disclosure, check with counsel before launch]</span
+          >
+          We use Google’s Gemini API under Google’s free (unpaid) service terms. Under those terms,
+          Google may use the content we send it, including the label photo, to provide, improve and
+          develop its products and services, and human reviewers at Google may read or annotate it.
+          Please photograph only the wine label: do not include people, faces, or personal documents
+          (such as receipts, IDs or cards) in a scan. The scan does not store the image; Wineyard
+          stores only the journal photo described in section 3.3, in our private storage.
+        </p>
+        <p>
+          <strong>Your choice:</strong> the app asks for your permission before it sends the first
+          label photo to Google’s Gemini API, and sends none if you decline. You can turn this off
+          or on at any time in Settings → AI label reading. Barcode scans never use AI. Turning it
+          off does not affect photos that were already sent.
+        </p>
+        <p>
+          If a scanned wine is not in our catalog, you can submit it. Wine details you submit
+          (producer, name, label text and similar) become part of the shared wine catalog that all
+          users see; we keep a private record linking the submission to your account to enforce a
+          daily submission limit.
+        </p>
+
+        <h3>3.8 Location</h3>
+        <p>
+          <strong>What:</strong> your device’s location, only while you are using the app and only
+          after you grant permission. <strong>Why:</strong> to show wine shops, bars, wineries and
+          events near you, and, if you choose, to tag where a tasting took place. A location is
+          stored only when you save it with a tasting entry, or when you choose “Use my current
+          location” as the place of an event you submit (that point is then public once the event is
+          approved). We never collect location in the background. You can withdraw permission at any
+          time in your device settings.
+        </p>
+
+        <h3>3.9 Camera and photo library</h3>
+        <p>
+          The app asks for camera access to scan labels, and for photo library access only when you
+          choose an existing picture to scan. We access only the photos you take or select.
+        </p>
+
+        <h3>3.10 Technical and security logs</h3>
+        <p>
+          <strong>What:</strong> our servers record structured logs of requests, such as the time,
+          the action, how long it took, whether it succeeded, a random request (trace) identifier
+          and your account identifier. Our logging tools automatically remove passwords, access
+          tokens, API keys, email addresses and image data before anything is written. Our hosting
+          provider’s infrastructure may also record technical data such as IP addresses and device
+          or browser information when the app connects to it. <strong>Why:</strong> to run, secure
+          and debug the service, enforce usage limits and prevent abuse.
+        </p>
+
+        <h3>3.11 What we do not collect</h3>
+        <ul>
+          <li>
+            No advertising identifiers, no ads, and no third-party analytics or tracking SDKs.
+          </li>
+          <li>No background location tracking.</li>
+          <li>No contacts, calendars or payment card data.</li>
+          <li>
+            We do not sell or rent your personal data, and we do not share it for advertising.
+          </li>
+        </ul>
+        <p>
+          You are not legally required to give us any personal data. Without an email address and
+          password we cannot create an account, and without camera or location permission the
+          related features will not work.
+        </p>
+
+        <h2 id="device">4. What stays on your device</h2>
+        <ul>
+          <li>
+            <strong>Sign-in tokens</strong> are stored in your device’s secure, encrypted storage
+            (iOS Keychain / Android Keystore), never in plain storage.
+          </li>
+          <li>
+            <strong>Offline copy</strong> of your own cellar, ratings and profile, so you can browse
+            them with poor signal. It never contains passwords or sign-in tokens and is deleted when
+            you sign out.
+          </li>
+          <li>
+            <strong>Preferences</strong> such as your age confirmation, theme and haptics setting.
+          </li>
+        </ul>
+
+        <h2 id="public">5. What other users can see</h2>
+        <p>
+          Other signed-in users can see your username (and profile picture, if you add one) next to
+          bottle sightings you report, including in the community activity feed. They cannot see
+          your email address, journal, notes, photos, cellar, wishlist or location. If you delete
+          your account, your sightings stay in the app but are no longer linked to you and show as
+          “Someone”.
+        </p>
+        <p>
+          Everyone, including people who are not signed in, can see the details of approved events
+          you submitted (host name, title, description, venue or location, times and ticket link),
+          but not that you submitted them. Other users see only the number of people going to an
+          event, never who RSVPed.
+        </p>
+
+        <h2 id="legal-bases">6. Legal bases (EU/EEA and UK users)</h2>
+        <p>
+          If the EU General Data Protection Regulation (GDPR) or the UK GDPR applies to you, we rely
+          on these legal bases:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <caption class="meta">
+              Purposes and legal bases
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Purpose</th>
+                <th scope="col">Legal basis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Account, journal, cellar, wishlist, label scanning, catalog matching</td>
+                <td>Performance of our contract with you (Art. 6(1)(b))</td>
+              </tr>
+              <tr>
+                <td>Location features</td>
+                <td>Your consent, given through the device permission (Art. 6(1)(a))</td>
+              </tr>
+              <tr>
+                <td>Showing your sightings and username to the community</td>
+                <td>
+                  Performance of our contract (the feature you use when you report a sighting)
+                </td>
+              </tr>
+              <tr>
+                <td>Event RSVPs, reviewing and publishing events you submit</td>
+                <td>
+                  Performance of our contract (the features you use when you RSVP or host an event)
+                </td>
+              </tr>
+              <tr>
+                <td>Security logs, scan and submission limits, abuse prevention, debugging</td>
+                <td>Our legitimate interest in a secure, reliable service (Art. 6(1)(f))</td>
+              </tr>
+              <tr>
+                <td>Keeping records the law requires, responding to lawful requests</td>
+                <td>Legal obligation (Art. 6(1)(c))</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Where we rely on consent, you can withdraw it at any time (for example by turning off
+          location permission). Where we rely on legitimate interests, you can object (section 10).
+        </p>
+
+        <h2 id="israel">7. Israeli privacy law</h2>
+        <p>
+          We process personal data in line with Israel’s Protection of Privacy Law, 5741-1981, as
+          amended (including Amendment No. 13), and the Protection of Privacy (Data Security)
+          Regulations, 5777-2017. This policy is our notice to you about the purposes of collection,
+          who receives the data, and whether you must provide it.
+          <span class="placeholder"
+            >[OWNER TO FILL: database registration or notification details, if required for this
+            database after legal review]</span
+          >
+        </p>
+
+        <h2 id="processors">8. Service providers and international transfers</h2>
+        <p>
+          We use the following providers to run Wineyard. They process data on our instructions (as
+          processors) unless stated otherwise.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <caption class="meta">
+              Service providers
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Provider</th>
+                <th scope="col">What it does</th>
+                <th scope="col">Where</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Supabase</td>
+                <td>
+                  Database, sign-in, email delivery for account emails, private photo storage and
+                  our server functions
+                </td>
+                <td>European Union (Ireland, AWS region eu-west-1)</td>
+              </tr>
+              <tr>
+                <td>Google (Gemini API)</td>
+                <td>
+                  Reads label images sent by our server during a scan.
+                  <span class="placeholder">[OWNER TO CONFIRM: draft]</span> Provided under Google’s
+                  free (unpaid) Gemini API terms: Google may use the submitted label photo to
+                  improve its products, and human reviewers may see it (section 3.7). The scan does
+                  not store the image; a journal photo (section 3.3) is stored only in our private
+                  storage at Supabase.
+                </td>
+                <td>
+                  Google’s global infrastructure, which may include the United States
+                  <span class="placeholder"
+                    >[OWNER TO FILL: Google’s retention period for free-tier Gemini API
+                    content]</span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>Mapbox</td>
+                <td>
+                  Map tiles for the Map tab in the mobile app. Loading map tiles reveals your IP
+                  address and the approximate area you are viewing. Mapbox telemetry is turned off;
+                  your location is never sent to Mapbox by the app. The web demo uses a built-in
+                  schematic map and does not contact Mapbox.
+                </td>
+                <td>United States and other countries</td>
+              </tr>
+              <tr>
+                <td>Expo (EAS)</td>
+                <td>
+                  Builds the app. The app does not currently use Expo’s update or push notification
+                  services, so it sends no personal data to Expo.
+                </td>
+                <td>United States</td>
+              </tr>
+              <tr>
+                <td>Apple App Store, Google Play</td>
+                <td>
+                  App distribution. Apple and Google process your download and store-account data as
+                  independent controllers under their own privacy policies.
+                </td>
+                <td>Global</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Our main database is in the EU, which Israel recognises as providing an adequate level of
+          protection, and the EU recognises Israel as adequate. When data goes to a country without
+          such recognition (for example the United States), we rely on safeguards such as the
+          European Commission’s Standard Contractual Clauses or the EU–US Data Privacy Framework,
+          where the provider participates, and on the conditions of the Israeli Protection of
+          Privacy (Transfer of Data to Databases Abroad) Regulations, 5761-2001. You can ask us for
+          details (section 14).
+        </p>
+        <p>
+          Event pages may include ticket links to websites run by event hosts or ticketing services.
+          Those sites have their own privacy policies.
+        </p>
+        <p>
+          We may disclose data if the law requires it, to protect the rights, safety or property of
+          users or others, or as part of a merger or sale of the business, in which case this policy
+          will continue to protect it.
+        </p>
+
+        <h2 id="retention">9. How long we keep data</h2>
+        <ul>
+          <li>
+            <strong>Account, profile, journal, cellar, wishlist, scan counts:</strong>
+            until you delete them or your account.
+          </li>
+          <li>
+            <strong>Label photos:</strong> until you delete your account; a photo for a journal
+            entry you close without saving is deleted (section 3.3)
+            <span class="placeholder">[OWNER TO CONFIRM: see section 3.3]</span>.
+          </li>
+          <li>
+            <strong>When you delete your account</strong> (Settings → Delete my account): we delete
+            your label photos first, then your sign-in account, which permanently deletes your
+            profile, journal entries, cellar and wishlist items, scan counts and the records linking
+            you to wines you submitted. Your bottle sightings are kept but anonymised (no longer
+            linked to you). Wines you submitted stay in the shared catalog without any link to you.
+            Your event RSVPs are deleted. Events you submitted are unlinked from your account; an
+            approved event stays listed until it ends as public venue information, and we may remove
+            pending or approved events you submitted on request.
+          </li>
+          <li>
+            <strong>Server logs:</strong> kept for
+            <span class="placeholder">[OWNER TO FILL: log retention period]</span>, then deleted.
+          </li>
+          <li>
+            <strong>Backups:</strong> deleted data may remain in encrypted backups for up to
+            <span class="placeholder">[OWNER TO FILL: backup retention period]</span> before being
+            overwritten.
+          </li>
+          <li>
+            We may keep limited data longer where the law requires it or to deal with a legal claim.
+          </li>
+        </ul>
+
+        <h2 id="rights">10. Your rights</h2>
+        <p>Depending on where you live, you have the right to:</p>
+        <ul>
+          <li><strong>Access</strong> the personal data we hold about you and get a copy.</li>
+          <li>
+            <strong>Correct</strong> data that is wrong or incomplete (you can change your username
+            and your journal entries in the app).
+          </li>
+          <li>
+            <strong>Delete</strong> your data (you can delete your whole account in the app at any
+            time, or by email: see <a href="../delete-account/">Delete your account</a>).
+          </li>
+          <li>
+            <strong>Object</strong> to processing based on legitimate interests, and
+            <strong>restrict</strong> processing in some cases.
+          </li>
+          <li><strong>Data portability:</strong> receive data you gave us in a common format.</li>
+          <li><strong>Withdraw consent</strong> at any time, without affecting earlier use.</li>
+        </ul>
+        <p>
+          To use these rights, email
+          <span class="placeholder">[OWNER TO FILL: contact email]</span> from the address linked to
+          your account. We will answer within the time the law sets (under Israeli law, within 30
+          days for access requests; under GDPR, within one month). We may need to confirm your
+          identity first.
+        </p>
+        <p>
+          You can also complain to a supervisory authority: in Israel, the
+          <strong>Privacy Protection Authority</strong> (Ministry of Justice); in the EU/EEA, the
+          data protection authority where you live or work; in the UK, the Information
+          Commissioner’s Office. We would appreciate the chance to resolve your concern first.
+        </p>
+
+        <h2 id="age">11. Age limit</h2>
+        <p>
+          Wineyard is about alcohol and is only for adults aged 18 or over, or the legal drinking
+          age where you live if that is higher. The app asks you to confirm your age before you can
+          sign up. We do not knowingly collect data from anyone under 18. If you believe a minor has
+          an account, contact us and we will delete it.
+        </p>
+
+        <h2 id="security">12. Security</h2>
+        <p>We protect your data with measures including:</p>
+        <ul>
+          <li>Encrypted connections (HTTPS/TLS) between the app and our servers.</li>
+          <li>
+            Database access rules that let each account read and change only its own private data.
+          </li>
+          <li>A private photo store served only through short-lived links.</li>
+          <li>Sign-in tokens kept in the device’s encrypted secure storage.</li>
+          <li>
+            Secret keys (for example for the AI service) kept only on our servers, never in the app.
+          </li>
+          <li>Usage limits, input validation and automatic removal of secrets from logs.</li>
+        </ul>
+        <p>
+          No system is perfectly secure. If a security incident affects your data, we will notify
+          you and the authorities as the law requires.
+        </p>
+
+        <h2 id="changes">13. Changes to this policy</h2>
+        <p>
+          We may update this policy as the app changes (for example when the map feature goes live).
+          We will change the “Last updated” date above and, for significant changes, tell you in the
+          app or by email before they take effect.
+        </p>
+
+        <h2 id="contact">14. Contact</h2>
+        <p>
+          <span class="placeholder">[OWNER TO FILL: legal entity name]</span><br />
+          <span class="placeholder">[OWNER TO FILL: postal address]</span><br />
+          Email: <span class="placeholder">[OWNER TO FILL: contact email]</span>
+        </p>
+      </main>
+      <footer class="site">
+        <p>
+          <a href="../terms/">Terms of Use</a> ·
+          <a href="../">Wineyard legal</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

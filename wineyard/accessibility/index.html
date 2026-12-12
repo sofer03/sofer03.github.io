@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- First in head: a meta CSP only governs what follows it. Same-origin stylesheet only; no inline
+         style or script, no external fonts, no forms (requests go by email or phone, never through this page). -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Wineyard Accessibility Statement</title>
+    <meta
+      name="description"
+      content="How the Wineyard app supports accessibility, its known limitations, and how to contact our accessibility coordinator."
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+      <header class="site">
+        <a class="brand" href="../">Wineyard</a>
+        <nav class="site" aria-label="Legal documents">
+          <ul>
+            <li><a href="../privacy/">Privacy Policy</a></li>
+            <li><a href="../terms/">Terms of Use</a></li>
+            <li><a href="../delete-account/">Delete account</a></li>
+            <li><a href="./" aria-current="page">Accessibility</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main id="main">
+        <div class="draft-note" role="note">
+          <p>Draft for review — not legal advice</p>
+          <p>
+            This statement has not been reviewed by a lawyer. Remove this note only after legal
+            review, after the device accessibility audit, and after every placeholder below has been
+            filled in.
+          </p>
+        </div>
+
+        <h1>Accessibility Statement</h1>
+        <p class="meta">
+          Wineyard, the wine label scanner and tasting journal app by
+          <span class="placeholder">[OWNER TO FILL: legal entity name]</span>.<br />
+          Last reviewed: <span class="placeholder">[OWNER TO FILL: review date]</span>
+        </p>
+        <p>
+          <a href="#he" lang="he">לגרסה בעברית</a>
+        </p>
+
+        <nav class="toc" aria-label="Contents">
+          <ol>
+            <li><a href="#commitment">Our commitment</a></li>
+            <li><a href="#standard">Standard we follow</a></li>
+            <li><a href="#supported">What is accessible</a></li>
+            <li><a href="#limitations">Known limitations</a></li>
+            <li><a href="#how-checked">How we checked</a></li>
+            <li><a href="#contact">Contact our accessibility coordinator</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="commitment">Our commitment</h2>
+        <p>
+          We want everyone, including people with disabilities, to be able to use Wineyard
+          independently. This statement describes what we have done, what is not yet accessible, and
+          how to get help or an alternative.
+        </p>
+
+        <h2 id="standard">Standard we follow</h2>
+        <p>
+          Wineyard aims to conform to Israeli Standard IS 5568 and the Web Content Accessibility
+          Guidelines (WCAG) 2.1 at level AA, as applied to a mobile app, under the Equal Rights for
+          Persons with Disabilities (Service Accessibility Adjustments) Regulations, 5773-2013. We
+          have not yet confirmed full conformance (see <a href="#how-checked">How we checked</a>).
+        </p>
+
+        <h2 id="supported">What is accessible</h2>
+        <ul>
+          <li>
+            <strong>Screen readers:</strong> buttons, links, switches, tabs and form fields have
+            names, roles and states for VoiceOver (iOS) and TalkBack (Android). Screen titles are
+            marked as headings. Errors and scan progress are announced.
+          </li>
+          <li>
+            <strong>Text size:</strong> the app follows your device's text size setting (Dynamic
+            Type on iOS, font size on Android). Buttons and chips grow with the text. Long wine
+            names may be shortened on cards; the full name is read out by screen readers and shown
+            on the wine's page.
+          </li>
+          <li>
+            <strong>Reduced motion:</strong> when your device's reduce-motion setting is on,
+            animations are replaced with short fades, pulsing map markers stop, and sheets follow
+            the setting.
+          </li>
+          <li>
+            <strong>Colour and contrast:</strong> text colours in the light and dark themes are
+            chosen to meet WCAG AA contrast; a few small coloured status labels are still being
+            checked. Status (live, upcoming, open, closed) is always shown in words, never by colour
+            alone.
+          </li>
+          <li>
+            <strong>Touch targets:</strong> touch areas are at least 48 points, with space between
+            them.
+          </li>
+          <li>
+            <strong>No gesture needed:</strong> every drag has a tap alternative. The rating slider
+            has − and + buttons, sheets can be resized by tapping their handle, and the map has zoom
+            buttons and a <strong>List view</strong> that lists every venue and event as text.
+          </li>
+          <li><strong>Haptics:</strong> vibration feedback can be switched off in Settings.</li>
+          <li>
+            <strong>These web pages</strong> use headings, a skip link, labelled navigation, and
+            follow your browser's light or dark setting.
+          </li>
+        </ul>
+
+        <h2 id="limitations">Known limitations</h2>
+        <p>We are working on the following. Until they are fixed, contact us for help.</p>
+        <ul>
+          <li>
+            <strong>Language:</strong> the app and these pages are in English only. A Hebrew version
+            is planned.
+          </li>
+          <li>
+            <strong>Scanning needs the camera or a photo:</strong> a wine can be identified only by
+            photographing its label or barcode, or by choosing a photo. There is no text search yet.
+            Our coordinator can look up a wine for you.
+          </li>
+          <li>
+            <strong>Map:</strong> the map itself is visual. Use <strong>List view</strong> for the
+            same venues and events as text.
+          </li>
+          <li>
+            <strong>Not yet verified on devices:</strong> the full app has not yet been tested end
+            to end with VoiceOver and TalkBack at the largest text sizes.
+          </li>
+        </ul>
+
+        <h2 id="how-checked">How we checked</h2>
+        <p>
+          A review of the app's code against WCAG 2.1 AA and our design system's accessibility rules
+          (labels, roles and states, text size, reduced motion, contrast in both themes, touch
+          targets, tap alternatives to gestures). Static code checks run on every change and confirm
+          that text follows the device text size and that every image is described or marked
+          decorative. A test on iPhone and Android devices with VoiceOver and TalkBack is planned
+          before launch. Date of this review:
+          <span class="placeholder">[OWNER TO FILL: review date]</span>.
+        </p>
+
+        <h2 id="contact">Contact our accessibility coordinator</h2>
+        <p>
+          If something in Wineyard is hard to use, or you need information in another way, contact
+          us. Tell us what you were trying to do, the screen, and your device and its accessibility
+          settings, if you can.
+        </p>
+        <ul>
+          <li>
+            Accessibility coordinator:
+            <span class="placeholder">[OWNER TO FILL: coordinator name]</span>
+          </li>
+          <li>Email: <span class="placeholder">[OWNER TO FILL: accessibility email]</span></li>
+          <li>Phone: <span class="placeholder">[OWNER TO FILL: phone number]</span></li>
+          <li>Postal address: <span class="placeholder">[OWNER TO FILL: postal address]</span></li>
+        </ul>
+        <p>
+          We reply within
+          <span class="placeholder">[OWNER TO FILL: response time, e.g. 5 business days]</span>.
+          Never send us your password.
+        </p>
+
+        <section id="he" lang="he" dir="rtl" aria-labelledby="he-title">
+          <h2 id="he-title">הצהרת נגישות</h2>
+          <p>
+            אנו רוצים שכל אחד, כולל אנשים עם מוגבלות, יוכל להשתמש ב-Wineyard באופן עצמאי. האפליקציה
+            שואפת לעמוד בתקן הישראלי ת"י 5568 ובהנחיות WCAG 2.1 ברמה AA, בהתאם לתקנות שוויון זכויות
+            לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013. טרם אימתנו עמידה מלאה.
+          </p>
+          <h3>מה נגיש</h3>
+          <ul>
+            <li>
+              תמיכה בקוראי מסך VoiceOver ו-TalkBack: שמות, תפקידים ומצבים לפקדים; הודעות שגיאה
+              מוקראות.
+            </li>
+            <li>גודל הטקסט מתאים את עצמו להגדרות המכשיר.</li>
+            <li>כאשר "הפחתת תנועה" מופעלת במכשיר, האנימציות מוחלפות במעברים קצרים.</li>
+            <li>
+              צבעי הטקסט נבחרו לעמוד בניגודיות AA בשתי ערכות הנושא; מצב מוצג תמיד במילים ולא בצבע
+              בלבד.
+            </li>
+            <li>לכל פעולת גרירה יש חלופה בהקשה; למפה יש תצוגת רשימה.</li>
+            <li>ניתן לכבות רטט בהגדרות.</li>
+          </ul>
+          <h3>מגבלות ידועות</h3>
+          <ul>
+            <li>האפליקציה ודפים אלה זמינים כעת באנגלית בלבד; גרסה בעברית מתוכננת.</li>
+            <li>זיהוי יין דורש מצלמה או תמונה; אין עדיין חיפוש טקסט. רכז הנגישות יכול לסייע.</li>
+            <li>טרם בוצעה בדיקה מלאה על מכשירים עם קוראי מסך.</li>
+          </ul>
+          <h3>פנייה לרכז הנגישות</h3>
+          <ul>
+            <li>
+              רכז/ת נגישות:
+              <span class="placeholder">[OWNER TO FILL: coordinator name]</span>
+            </li>
+            <li>דוא"ל: <span class="placeholder">[OWNER TO FILL: accessibility email]</span></li>
+            <li>טלפון: <span class="placeholder">[OWNER TO FILL: phone number]</span></li>
+            <li>כתובת: <span class="placeholder">[OWNER TO FILL: postal address]</span></li>
+          </ul>
+          <p>
+            נשיב תוך
+            <span class="placeholder">[OWNER TO FILL: response time, e.g. 5 business days]</span>.
+            תאריך עדכון ההצהרה: <span class="placeholder">[OWNER TO FILL: review date]</span>.
+          </p>
+        </section>
+      </main>
+      <footer class="site">
+        <p>
+          <a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a> ·
+          <a href="../">Wineyard legal</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
