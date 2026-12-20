@@ -113,7 +113,7 @@
           </li>
           <li>
             We show no ads, we do not sell your data, and the app contains no third-party analytics
-            or advertising tracking tools.
+            or advertising tracking tools. It sends crash reports (section 3.10) so we can fix bugs.
           </li>
           <li>You can delete your account at any time in the app: Settings → Delete my account.</li>
         </ul>
@@ -153,7 +153,7 @@
           short-lived links. If the copy cannot be made, no photo is uploaded and your entry is
           saved without one.
           <span class="placeholder"
-            >[OWNER TO CONFIRM after a device check: the re-encoded copy is
+            >[OWNER TO CONFIRM after the device check in docs/HANDOFF.md: the re-encoded copy is
             intended to drop the photo’s embedded metadata (EXIF, which can include the location
             where the photo was taken and your device details). Do not state this as fact until an
             uploaded photo has been checked on iOS and Android.]</span
@@ -263,14 +263,38 @@
           and your account identifier. Our logging tools automatically remove passwords, access
           tokens, API keys, email addresses and image data before anything is written. Our hosting
           provider’s infrastructure may also record technical data such as IP addresses and device
-          or browser information when the app connects to it. <strong>Why:</strong> to run, secure
-          and debug the service, enforce usage limits and prevent abuse.
+          or browser information when the app connects to it. We also keep a tamper-resistant
+          security log of account events (sign-ins, password, email and two-factor changes,
+          moderation actions and account deletion) that identifies you only by a keyed pseudonym,
+          never by email address, for one year; it is not removed when you delete your account.
+          <strong>Why:</strong> to run, secure and debug the service, enforce usage limits and
+          prevent abuse.
+        </p>
+        <p>
+          <strong>Crash reports:</strong> when the mobile app crashes or hits an unexpected error,
+          it sends a crash report to our crash-reporting provider, Sentry (section 8): the error,
+          where in the app’s code it happened, the app version and build, and device technical data
+          (model, operating system version, memory, and similar). For errors in the app’s JavaScript
+          code, the app removes email addresses, access tokens, web-address parameters and your
+          device’s name before the report leaves your phone. Native crashes, app hangs (iOS) and
+          “app not responding” reports (Android) are sent directly by Sentry’s native components and
+          do not pass through that step; they rely on Sentry’s server-side data scrubbing.
+          <span class="placeholder"
+            >[OWNER TO CONFIRM: Sentry server-side data scrubbing is on, and a native test crash was
+            checked to carry no user identifier or device name]</span
+          >
+          The app attaches no account identifier, name or email to crash reports, and they are not
+          used for analytics, advertising or tracking. The web demo sends no crash reports.
+          <span class="placeholder"
+            >[OWNER TO FILL: crash report retention period set in Sentry]</span
+          >
         </p>
 
         <h3>3.11 What we do not collect</h3>
         <ul>
           <li>
-            No advertising identifiers, no ads, and no third-party analytics or tracking SDKs.
+            No advertising identifiers, no ads, and no third-party analytics or tracking SDKs. The
+            app’s only third-party diagnostic tool is crash reporting (section 3.10).
           </li>
           <li>No background location tracking.</li>
           <li>No contacts, calendars or payment card data.</li>
@@ -433,6 +457,22 @@
                   schematic map and does not contact Mapbox.
                 </td>
                 <td>United States and other countries</td>
+              </tr>
+              <tr>
+                <td>Sentry (Functional Software, Inc.)</td>
+                <td>
+                  Crash and error reports from the mobile app (section 3.10).
+                  <span class="placeholder"
+                    >[OWNER TO CONFIRM: Sentry is set not to store IP addresses, and its server-side
+                    data scrubbing is on]</span
+                  >
+                </td>
+                <td>
+                  <span class="placeholder"
+                    >[OWNER TO FILL: the Sentry data region chosen when the project was created (EU
+                    or United States)]</span
+                  >
+                </td>
               </tr>
               <tr>
                 <td>Expo (EAS)</td>
